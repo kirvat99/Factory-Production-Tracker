@@ -1,0 +1,34 @@
+body{
+
+    background:#eef2f7;
+
+    min-height:100vh;
+
+}
+
+.logo{
+
+    width:160px;
+
+}
+
+.card{
+
+    margin-top:40px;
+
+}
+
+.btn{
+
+    height:55px;
+
+    font-size:18px;
+
+}
+
+.form-control,
+.form-select{
+
+    height:50px;
+
+}
